@@ -1,0 +1,1 @@
+Additional development checks of shorter cycles: 48 ticks to 40 ticks, several unstable long trials. Excluded from the primary candidate before testing. Speed is not claimed to improve.
