@@ -1,0 +1,8 @@
+/upstream/
+/compact-local.py
+/.venv/
+/rerun/
+__pycache__/
+*.py[cod]
+MUJOCO_LOG.TXT
+.DS_Store

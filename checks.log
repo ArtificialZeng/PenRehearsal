@@ -1,0 +1,13 @@
+test_manifest (test_public.Evidence.test_manifest) ... ok
+test_one_read_isolated (test_public.Evidence.test_one_read_isolated) ... ok
+test_scores (test_public.Evidence.test_scores) ... ok
+test_two_trajectories (test_public.Evidence.test_two_trajectories) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.914s
+
+OK
+845231 old proposal 1 previews 14 turns 30.7434 floor_time None
+845231 new proposal 1 previews 14 turns 18.0869 floor_time 35.78
+845241 old proposal 2 previews 21 turns 0.1048 floor_time 0.515
+845241 new proposal 2 previews 21 turns 30.7248 floor_time None

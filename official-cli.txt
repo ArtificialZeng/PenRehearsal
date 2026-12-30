@@ -1,0 +1,24 @@
+python upstream/eval.py upstream/365b.py --seed 179207 --trials 1
+179207    0.01 effective turns  FAIL
+Passed 0/1 (0.0%)
+python upstream/eval.py rehearse.py --seed 179207 --trials 1
+179207   30.79 effective turns  PASS
+Passed 1/1 (100.0%)
+python upstream/eval.py upstream/365b.py --seed 179456 --trials 1
+179456    3.62 effective turns  FAIL
+Passed 0/1 (0.0%)
+python upstream/eval.py rehearse.py --seed 179456 --trials 1
+179456   30.73 effective turns  PASS
+Passed 1/1 (100.0%)
+python upstream/eval.py upstream/365b.py --seed 845231 --trials 1
+845231   30.74 effective turns  PASS
+Passed 1/1 (100.0%)
+python upstream/eval.py rehearse.py --seed 845231 --trials 1
+845231   18.09 effective turns  FAIL
+Passed 0/1 (0.0%)
+python upstream/eval.py upstream/365b.py --seed 845241 --trials 1
+845241    0.10 effective turns  FAIL
+Passed 0/1 (0.0%)
+python upstream/eval.py rehearse.py --seed 845241 --trials 1
+845241   30.72 effective turns  PASS
+Passed 1/1 (100.0%)
